@@ -1,4 +1,4 @@
-// Lider Hurda Geri Dönüşüm - Master JS Control Unit (V15 - November 2026 Updated Borsa Prices)
+// Lider Hurda Geri Dönüşüm - Master JS Control Unit (V16 - 25 November 2026 Updated Borsa Prices)
 document.addEventListener('DOMContentLoaded', () => {
     
     // 1. Initialize AOS (Animate on Scroll)
@@ -102,9 +102,16 @@ document.addEventListener('DOMContentLoaded', () => {
     };
 
     document.querySelectorAll('.borsa-table tr').forEach(row => {
-        row.addEventListener('click', () => {
+        row.addEventListener('click', (e) => {
             const cat = row.getAttribute('data-category');
             if(!cat || !productData[cat]) return;
+
+            // Clicking the chart/analysis icon cell on corporate-table navigates directly to detail page
+            if (row.closest('.corporate-table') && e.target.closest('td:last-child')) {
+                const targetPage = categoryToPage[cat] || (cat + '.html');
+                window.location.href = targetPage;
+                return;
+            }
 
             const data = productData[cat];
             document.querySelectorAll('.borsa-table tr').forEach(r => r.classList.remove('active-row'));
@@ -120,6 +127,10 @@ document.addEventListener('DOMContentLoaded', () => {
                         segRegions.innerHTML = `<div class="chip-container">${regionList.map(r => `<span class="bg-chip">${r.trim()}</span>`).join('')}</div>`;
                     }
                     if(segIcon) segIcon.className = `fas ${data.icon}`;
+                    const detailBtn = document.getElementById('segment-detail-link');
+                    if (detailBtn) {
+                        detailBtn.href = categoryToPage[cat] || (cat + '.html');
+                    }
                     segmentDisplay.style.opacity = '1';
                 }, 200);
             }
@@ -204,7 +215,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // 7. Dynamic Borsa Engine (V26) - MASTER SYNC MODE WITH OCTOBER 2026 PRICES
+    // 7. Dynamic Borsa Engine (V27) - MASTER SYNC MODE WITH NOVEMBER 2026 PRICES
     const priceData = {
         'dkp-demir': 17.50,
         'insaat-demiri': 16.60,
@@ -325,6 +336,22 @@ document.addEventListener('DOMContentLoaded', () => {
         'antigron-kablo': 'kablo-hurdasi.html',
         'pano-bakir': 'lama-bakir.html',
         'bakir-talasi': 'bakir-fiyat-analizi.html',
+        'yanik-bakir': 'bakir-hurda-fiyatlari-bugun.html',
+        'bronz-kizil': 'sari-hurda.html',
+        'teneke-hurda': 'hurda-demir.html',
+        'ekstra-demir': 'ekstra-demir.html',
+        'pik-demir': 'hurda-demir.html',
+        'aluminyum-tel': 'aluminyum-tel.html',
+        'aluminyum-sert': 'aluminyum-sert.html',
+        'aluminyum-kutu': 'aluminyum-kutu.html',
+        'aluminyum-radyator': 'arac-radyatoru.html',
+        'sari-cubuk': 'sari-hurda.html',
+        'sari-su-saati': 'sari-hurda.html',
+        'sari-talas': 'sari-hurda.html',
+        'krom-316': 'krom-paslanmaz.html',
+        'krom-430': 'krom-paslanmaz.html',
+        'krom-201': 'krom-paslanmaz.html',
+        'kursun-boru': 'kursun-hurdasi.html',
         'sari-analiz': 'sari-hurda-analizi.html',
         'krom-analiz': 'krom-analiz-rehberi.html'
     };
@@ -332,6 +359,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const tableRows = document.querySelectorAll('tbody tr[data-category]');
     tableRows.forEach(row => {
         row.style.cursor = 'pointer';
+        if (row.closest('.corporate-table')) return;
         row.addEventListener('click', (e) => {
             // Prevent redirect if clicking interactive buttons inside table row
             if (e.target.closest('a') || e.target.closest('button')) return;
