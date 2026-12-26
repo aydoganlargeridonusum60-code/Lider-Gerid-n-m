@@ -3416,3 +3416,413 @@ table {
         grid-template-columns: 1fr;
     }
 }
+
+/* ==========================================================================
+   TAM MOBİL UYUMLULUK & ALT SAYFA BİLEŞEN SİSTEMİ (RESPONSIVE PRO V2)
+   ========================================================================== */
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    width: 100%;
+    align-items: flex-start;
+}
+
+.col-lg-3 {
+    flex: 0 0 260px;
+    max-width: 100%;
+}
+
+.col-lg-5 {
+    flex: 1 1 320px;
+    min-width: 0;
+}
+
+.col-lg-6 {
+    flex: 1 1 320px;
+    min-width: 0;
+}
+
+.col-lg-7 {
+    flex: 1.3 1 340px;
+    min-width: 0;
+}
+
+.col-lg-9 {
+    flex: 1 1 0%;
+    min-width: 0;
+}
+
+.text-center .premium-p,
+.text-center .section-p {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.service-hero-box {
+    background: var(--grad-steel-glow);
+    padding: 130px 20px 65px;
+    position: relative;
+    overflow: hidden;
+}
+
+.bakir-highlight-box {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(52, 211, 153, 0.32);
+    border-radius: 16px;
+    padding: 24px;
+    margin-top: 28px;
+    backdrop-filter: blur(8px);
+}
+
+.price-badge-xl {
+    font-family: var(--font-mono);
+    font-size: clamp(1.5rem, 4.5vw, 2.3rem);
+    font-weight: 900;
+    color: #34d399;
+    display: block;
+    margin: 6px 0;
+    line-height: 1.25;
+}
+
+.cta-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+}
+
+.btn-call-hero,
+.cta-btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 48px;
+    padding: 14px 24px;
+    background: var(--green-500);
+    color: #ffffff !important;
+    font-weight: 800;
+    border-radius: 12px;
+    text-decoration: none;
+    box-shadow: var(--shadow-green);
+    transition: var(--transition);
+}
+
+.btn-call-hero:hover,
+.cta-btn-primary:hover {
+    background: var(--green-600);
+    transform: translateY(-2px);
+    color: #ffffff !important;
+}
+
+.btn-wa-hero,
+.cta-btn-wa {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 48px;
+    padding: 14px 24px;
+    background: #25d366;
+    color: #ffffff !important;
+    font-weight: 800;
+    border-radius: 12px;
+    text-decoration: none;
+    box-shadow: 0 8px 20px rgba(37, 211, 102, 0.3);
+    transition: var(--transition);
+}
+
+.btn-wa-hero:hover,
+.cta-btn-wa:hover {
+    background: #1eb954;
+    transform: translateY(-2px);
+    color: #ffffff !important;
+}
+
+.calc-box-pro {
+    border-radius: 16px;
+    padding: clamp(22px, 4vw, 36px) !important;
+    margin: 32px 0;
+}
+
+.calc-input-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 18px;
+    margin: 22px 0;
+}
+
+.calc-form-control {
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 14px;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-family: var(--font-body);
+    font-weight: 600;
+}
+
+.calc-res-display {
+    background: #f0fdf4;
+    border: 1px solid #bbf7d0;
+    border-radius: 12px;
+    padding: 20px 16px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.calc-res-val {
+    font-family: var(--font-mono);
+    font-size: clamp(1.6rem, 5vw, 2.2rem);
+    font-weight: 900;
+    color: #15803d;
+    display: block;
+    margin: 6px 0;
+}
+
+.silo-grid-modern {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 18px;
+}
+
+.price-filter-btn {
+    padding: 8px 16px;
+    border-radius: 999px;
+    border: 1px solid var(--steel-200);
+    background: #ffffff;
+    color: var(--navy-800);
+    font-weight: 700;
+    font-size: 0.88rem;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.price-filter-btn:hover {
+    border-color: var(--green-500);
+    color: var(--green-700);
+}
+
+.price-filter-btn.active {
+    background: var(--green-600);
+    color: #ffffff;
+    border-color: var(--green-600);
+    box-shadow: 0 4px 12px rgba(37, 107, 49, 0.25);
+}
+
+.analysis-grid {
+    display: grid;
+    grid-template-columns: 1fr 320px;
+    gap: 32px;
+    align-items: start;
+}
+
+.analysis-main,
+.analysis-sidebar {
+    min-width: 0;
+}
+
+.sidebar-widget {
+    background: #ffffff;
+    border: 1px solid var(--steel-200);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 24px;
+    box-shadow: var(--shadow-sm);
+}
+
+.live-ticker {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.ticker-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 12px;
+    background: var(--steel-50);
+    border-radius: 8px;
+    font-size: 0.9rem;
+}
+
+.data-box {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 14px;
+    margin: 20px 0;
+}
+
+.data-item {
+    background: var(--steel-50);
+    border: 1px solid var(--steel-200);
+    border-radius: 10px;
+    padding: 14px 16px;
+}
+
+.data-item .label {
+    display: block;
+    font-size: 0.8rem;
+    color: var(--steel-500);
+    margin-bottom: 4px;
+}
+
+.data-item .value {
+    font-weight: 800;
+    font-size: 1rem;
+}
+
+.category-group,
+.expertise-table-wrapper {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+@media (max-width: 992px) {
+    .row {
+        flex-direction: column;
+        gap: 24px;
+    }
+    .col-lg-3,
+    .col-lg-5,
+    .col-lg-6,
+    .col-lg-7,
+    .col-lg-9 {
+        flex: 1 1 100%;
+        width: 100%;
+        max-width: 100%;
+    }
+    .analysis-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 0.75rem 0;
+    }
+    .nav-links {
+        top: 64px;
+        max-height: calc(100vh - 64px);
+        overflow-y: auto;
+        padding: 16px 20px 24px;
+    }
+    .hero {
+        min-height: auto;
+        padding: 106px 0 56px !important;
+    }
+    .about-hero,
+    .analysis-hero,
+    .service-hero-box,
+    .gallery-hero {
+        min-height: auto;
+        padding: 102px 14px 46px !important;
+    }
+    .premium-title {
+        font-size: clamp(1.7rem, 6.8vw, 2.35rem) !important;
+    }
+    .btn,
+    .btn-call-hero,
+    .btn-wa-hero,
+    .cta-btn-primary,
+    .cta-btn-wa {
+        white-space: normal !important;
+        height: auto !important;
+        min-height: 46px;
+        padding: 12px 18px !important;
+        line-height: 1.35;
+        text-align: center;
+        justify-content: center;
+    }
+    .calc-wrapper {
+        padding: 24px 16px;
+    }
+    .calc-result-card {
+        padding: 24px 18px;
+    }
+    .analysis-segment {
+        padding: 22px 16px;
+    }
+    .summary-box {
+        padding: 24px 18px;
+    }
+    .modal-content {
+        padding: 24px 18px;
+    }
+    .bakir-highlight-box {
+        padding: 18px 16px;
+    }
+    section.geo-direct-answer {
+        padding: 18px 16px !important;
+    }
+    .copper-table th,
+    .copper-table td,
+    .price-table th,
+    .price-table td,
+    .corporate-table th,
+    .corporate-table td,
+    .premium-price-table th,
+    .premium-price-table td,
+    .expertise-table th,
+    .expertise-table td {
+        padding: 11px 10px !important;
+        font-size: 0.85rem !important;
+    }
+    .premium-select,
+    .premium-input,
+    .calc-form-control,
+    select,
+    input[type="number"],
+    input[type="text"] {
+        font-size: 16px !important;
+    }
+    .floating-contact {
+        display: none !important;
+    }
+    .sticky-action-bar {
+        padding-bottom: calc(10px + env(safe-area-inset-bottom, 0px));
+    }
+}
+
+@media (max-width: 520px) {
+    .logo {
+        font-size: 1.25rem;
+        gap: 8px;
+    }
+    .brand-logo-img {
+        width: 34px;
+        height: 34px;
+    }
+    .cta-group,
+    .hero-btns,
+    .quote-actions,
+    .cta__actions {
+        flex-direction: column;
+        width: 100%;
+    }
+    .cta-group a,
+    .btn-call-hero,
+    .btn-wa-hero,
+    .cta-btn-primary,
+    .cta-btn-wa {
+        width: 100%;
+    }
+    .full-price-table th:nth-child(4),
+    .full-price-table td:nth-child(4) {
+        display: none !important;
+    }
+    .full-price-table .item-name {
+        white-space: normal !important;
+        font-size: 0.9rem !important;
+        line-height: 1.35;
+    }
+    .corporate-table th:nth-child(1),
+    .corporate-table td:nth-child(1),
+    .corporate-table th:nth-child(4),
+    .corporate-table td:nth-child(4) {
+        display: none !important;
+    }
+}

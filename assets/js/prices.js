@@ -228,10 +228,10 @@ const HURDA_PRICES = {
             category: "kablo",
             grade: "%30 - %40 Bakır Verimi",
             unit: "KG",
-            priceMin: 320.00,
-            priceMax: 360.00,
-            priceTonaj: 370.00,
-            change: "0.0%",
+            priceMin: 480.00,
+            priceMax: 480.00,
+            priceTonaj: 490.00,
+            change: "+1.5%",
             url: "hurda-kablo.html",
             description: "Şantiyelerden ve yıkımlardan çıkan ayrıştırılmamış karmaşık kablo demetleri."
         },
@@ -241,10 +241,10 @@ const HURDA_PRICES = {
             category: "kablo",
             grade: "%30 - %40 Bakır Verimi",
             unit: "KG",
-            priceMin: 320.00,
-            priceMax: 360.00,
-            priceTonaj: 370.00,
-            change: "0.0%",
+            priceMin: 480.00,
+            priceMax: 480.00,
+            priceTonaj: 490.00,
+            change: "+1.5%",
             url: "hurda-kablo.html",
             description: "Şantiyelerden ve yıkımlardan çıkan karmaşık karışık kablo demetleri."
         },
@@ -518,21 +518,24 @@ const HURDA_PRICES = {
         let rowsHtml = "";
         Object.values(this.items).forEach(item => {
             if (filterCategory && item.category !== filterCategory) return;
+            const priceRangeText = item.priceMin === item.priceMax
+                ? `${item.priceMin.toFixed(2)} TL`
+                : `${item.priceMin.toFixed(2)} - ${item.priceMax.toFixed(2)} TL`;
             rowsHtml += `
                 <tr data-category="${item.id}">
                     <td>
-                        <a href="${item.url}" style="color: #fff; font-weight: 700; text-decoration: none;">
+                        <a href="${item.url}" style="color: #0b1e33; font-weight: 700; text-decoration: none;">
                             ${item.name}
                         </a>
-                        <small style="display:block; color: #9ca3af; font-size: 0.8rem;">${item.grade}</small>
+                        <small style="display:block; color: #475569; font-size: 0.8rem;">${item.grade}</small>
                     </td>
-                    <td class="price-val" style="color: #10b981; font-weight: 800; font-size: 1.1rem;">
-                        ${item.priceMin.toFixed(2)} - ${item.priceMax.toFixed(2)} TL
+                    <td class="price-val" style="color: #15803d; font-weight: 800; font-size: 1.05rem;">
+                        ${priceRangeText}
                     </td>
                     <td>${item.unit}</td>
-                    <td style="color: #34d399; font-weight: 700;">${item.priceTonaj.toFixed(2)} TL</td>
+                    <td style="color: #166534; font-weight: 700;">${item.priceTonaj.toFixed(2)} TL</td>
                     <td>
-                        <a href="https://wa.me/905364863466?text=${encodeURIComponent('Merhaba, ' + item.name + ' için fiyat teklifi almak istiyorum.')}" class="btn-wa-sm" style="background: #25d366; color: #fff; padding: 6px 12px; border-radius: 6px; font-size: 0.82rem; text-decoration: none; font-weight: 700; display: inline-flex; align-items: center; gap: 5px;">
+                        <a href="https://wa.me/905364863466?text=${encodeURIComponent('Merhaba, ' + item.name + ' için fiyat teklifi almak istiyorum.')}" class="btn-wa-sm" style="background: #25d366; color: #fff; padding: 6px 12px; border-radius: 6px; font-size: 0.82rem; text-decoration: none; font-weight: 700; display: inline-flex; align-items: center; gap: 5px; white-space: nowrap;">
                             <i class="fab fa-whatsapp"></i> Teklif Al
                         </a>
                     </td>

@@ -224,7 +224,7 @@ document.addEventListener('DOMContentLoaded', () => {
         'kirkambar-bakir': 640.00,
         'bakir-boru': 665.00,
         'bobinaj-bakir': 680.00,
-        'kablo': 320.00,
+        'kablo': 480.00,
         'kablo-tek-damar': 520.00,
         'kablo-antigron': 440.00,
         'kablo-ttr': 395.00,
@@ -271,7 +271,7 @@ document.addEventListener('DOMContentLoaded', () => {
         'kursun-boru': 85.00,
         'ekstra-demir': 16.60,
         'bir-grup-demir': 16.90,
-        'kablo-hurdasi': 320.00,
+        'kablo-hurdasi': 480.00,
         'aluminyum-hurda': 148.00,
         'sari-hurda': 340.00,
         'krom-paslanmaz': 78.00
