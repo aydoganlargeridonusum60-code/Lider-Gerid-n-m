@@ -1,4 +1,4 @@
-// Lider Hurda Geri Dönüşüm - Master JS Control Unit (V16 - 25 November 2026 Updated Borsa Prices)
+// Lider Hurda Geri Dönüşüm - Master JS Control Unit (V17 - 26 December 2026 Updated Borsa Prices)
 document.addEventListener('DOMContentLoaded', () => {
     
     // 1. Initialize AOS (Animate on Scroll)
@@ -215,7 +215,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // 7. Dynamic Borsa Engine (V27) - MASTER SYNC MODE WITH NOVEMBER 2026 PRICES
+    // 7. Dynamic Borsa Engine (V28) - MASTER SYNC MODE WITH DECEMBER 2026 PRICES
     const priceData = {
         'dkp-demir': 17.50,
         'insaat-demiri': 16.60,

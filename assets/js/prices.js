@@ -4,8 +4,8 @@
  */
 const HURDA_PRICES = {
     meta: {
-        lastUpdate: "2026-11-25",
-        updateTime: "13:45",
+        lastUpdate: "2026-12-26",
+        updateTime: "23:25",
         currency: "TL",
         currencySymbol: "₺",
         marketStatus: "Açık (Canlı LME & Serbest Piyasa Endeksli)"
